@@ -1,28 +1,34 @@
 {
-  "last_updated": "2026-12-01T08:11:48+00:00",
+  "last_updated": "2026-12-02T09:48:34+00:00",
   "regions": [
     {
       "code": "US-EAST",
       "name": "Virginia",
-      "stress": 55,
+      "stress": 56,
       "weather": {
-        "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+        "temperature_c": -0.8,
+        "precipitation_today_mm": 0.0,
+        "precipitation_now_mm": 0.0
       }
     },
     {
       "code": "EU-WEST",
       "name": "Dublino",
-      "stress": 25,
+      "stress": 26,
       "weather": {
-        "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+        "temperature_c": 6.2,
+        "precipitation_today_mm": 0.0,
+        "precipitation_now_mm": 0.0
       }
     },
     {
       "code": "AP-SE",
       "name": "Singapore",
-      "stress": 40,
+      "stress": 46,
       "weather": {
-        "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+        "temperature_c": 30.1,
+        "precipitation_today_mm": 3.9,
+        "precipitation_now_mm": 0.0
       }
     },
     {
@@ -30,7 +36,9 @@
       "name": "São Paulo",
       "stress": 30,
       "weather": {
-        "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+        "temperature_c": 22.1,
+        "precipitation_today_mm": 3.3,
+        "precipitation_now_mm": 0.0
       }
     },
     {
@@ -38,7 +46,9 @@
       "name": "Phoenix",
       "stress": 85,
       "weather": {
-        "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+        "temperature_c": 14.4,
+        "precipitation_today_mm": 6.1,
+        "precipitation_now_mm": 0.0
       }
     }
   ],
@@ -46,17 +56,17 @@
     {
       "job": "training-llm-7b",
       "region": "EU-WEST",
-      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (25%)."
+      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (26%)."
     },
     {
       "job": "finetune-vision-v3",
       "region": "EU-WEST",
-      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (25%)."
+      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (26%)."
     },
     {
       "job": "batch-embed-nightly",
       "region": "EU-WEST",
-      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (25%)."
+      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (26%)."
     },
     {
       "job": "inference-api-live",
@@ -64,6 +74,6 @@
       "rationale": "Job non flessibile: eseguito nella regione di origine, non instradabile."
     }
   ],
-  "liters_avoided_total": 29001.6,
-  "liters_avoided_this_run": 72.0
+  "liters_avoided_total": 29072.4,
+  "liters_avoided_this_run": 70.8
 }
