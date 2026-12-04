@@ -5969,3 +5969,20 @@ Litri stimati evitati in questo ciclo: **70.8 L** (totale cumulativo dall'avvio:
 - **inference-api-live** → `locale` — Job non flessibile: eseguito nella regione di origine, non instradabile.
 
 Litri stimati evitati in questo ciclo: **78.0 L** (totale cumulativo dall'avvio: 29150.4 L)
+
+## Ciclo 2026-12-04T09:24:55+00:00
+
+| Regione | Stress idrico | Job instradati |
+|---|---|---|
+| Virginia (US-EAST) | 50% | — |
+| Dublino (EU-WEST) | 26% | training-llm-7b, finetune-vision-v3, batch-embed-nightly |
+| Singapore (AP-SE) | 36% | — |
+| São Paulo (SA-EAST) | 30% | — |
+| Phoenix (US-SW) | 75% | — |
+
+- **training-llm-7b** → `EU-WEST` — Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (26%).
+- **finetune-vision-v3** → `EU-WEST` — Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (26%).
+- **batch-embed-nightly** → `EU-WEST` — Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (26%).
+- **inference-api-live** → `locale` — Job non flessibile: eseguito nella regione di origine, non instradabile.
+
+Litri stimati evitati in questo ciclo: **58.8 L** (totale cumulativo dall'avvio: 29209.2 L)
