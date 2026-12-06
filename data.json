@@ -1,22 +1,22 @@
 {
-  "last_updated": "2026-12-06T04:56:42+00:00",
+  "last_updated": "2026-12-06T14:54:46+00:00",
   "regions": [
     {
       "code": "US-EAST",
       "name": "Virginia",
-      "stress": 55,
+      "stress": 61,
       "weather": {
-        "temperature_c": 13.1,
-        "precipitation_today_mm": 5.8,
+        "temperature_c": 14.2,
+        "precipitation_today_mm": 0.0,
         "precipitation_now_mm": 0.0
       }
     },
     {
       "code": "EU-WEST",
       "name": "Dublino",
-      "stress": 26,
+      "stress": 31,
       "weather": {
-        "temperature_c": 8.2,
+        "temperature_c": 11.0,
         "precipitation_today_mm": 0.0,
         "precipitation_now_mm": 0.0
       }
@@ -24,11 +24,11 @@
     {
       "code": "AP-SE",
       "name": "Singapore",
-      "stress": 52,
+      "stress": 40,
       "weather": {
-        "temperature_c": 32.6,
-        "precipitation_today_mm": 6.4,
-        "precipitation_now_mm": 0.05
+        "temperature_c": 25.0,
+        "precipitation_today_mm": 4.9,
+        "precipitation_now_mm": 0.0
       }
     },
     {
@@ -36,17 +36,17 @@
       "name": "São Paulo",
       "stress": 20,
       "weather": {
-        "temperature_c": 16.0,
-        "precipitation_today_mm": 18.2,
-        "precipitation_now_mm": 0.08
+        "temperature_c": 20.8,
+        "precipitation_today_mm": 29.5,
+        "precipitation_now_mm": 0.33
       }
     },
     {
       "code": "US-SW",
       "name": "Phoenix",
-      "stress": 91,
+      "stress": 86,
       "weather": {
-        "temperature_c": 10.4,
+        "temperature_c": 4.8,
         "precipitation_today_mm": 0.0,
         "precipitation_now_mm": 0.0
       }
@@ -74,6 +74,6 @@
       "rationale": "Job non flessibile: eseguito nella regione di origine, non instradabile."
     }
   ],
-  "liters_avoided_total": 29608.8,
-  "liters_avoided_this_run": 85.2
+  "liters_avoided_total": 29688.0,
+  "liters_avoided_this_run": 79.2
 }
