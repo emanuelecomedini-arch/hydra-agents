@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-24T04:13:11+00:00",
+  "last_updated": "2026-12-24T12:58:16+00:00",
   "regions": [
     {
       "code": "US-EAST",
       "name": "Virginia",
-      "stress": 55,
+      "stress": 45,
       "weather": {
-        "temperature_c": 18.2,
-        "precipitation_today_mm": 2.7,
-        "precipitation_now_mm": 0.0
+        "temperature_c": 19.1,
+        "precipitation_today_mm": 24.7,
+        "precipitation_now_mm": 0.1
       }
     },
     {
@@ -16,7 +16,7 @@
       "name": "Dublino",
       "stress": 31,
       "weather": {
-        "temperature_c": 11.2,
+        "temperature_c": 14.4,
         "precipitation_today_mm": 0.0,
         "precipitation_now_mm": 0.0
       }
@@ -26,18 +26,18 @@
       "name": "Singapore",
       "stress": 36,
       "weather": {
-        "temperature_c": 30.9,
-        "precipitation_today_mm": 13.3,
+        "temperature_c": 26.9,
+        "precipitation_today_mm": 11.2,
         "precipitation_now_mm": 0.0
       }
     },
     {
       "code": "SA-EAST",
       "name": "São Paulo",
-      "stress": 30,
+      "stress": 42,
       "weather": {
-        "temperature_c": 25.4,
-        "precipitation_today_mm": 1.4,
+        "temperature_c": 32.6,
+        "precipitation_today_mm": 0.7,
         "precipitation_now_mm": 0.0
       }
     },
@@ -46,7 +46,7 @@
       "name": "Phoenix",
       "stress": 86,
       "weather": {
-        "temperature_c": 5.1,
+        "temperature_c": 0.3,
         "precipitation_today_mm": 0.0,
         "precipitation_now_mm": 0.0
       }
@@ -55,18 +55,18 @@
   "decisions": [
     {
       "job": "training-llm-7b",
-      "region": "SA-EAST",
-      "rationale": "Regola semplice (modalità gratuita): São Paulo ha lo stress idrico più basso attualmente (30%)."
+      "region": "EU-WEST",
+      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (31%)."
     },
     {
       "job": "finetune-vision-v3",
-      "region": "SA-EAST",
-      "rationale": "Regola semplice (modalità gratuita): São Paulo ha lo stress idrico più basso attualmente (30%)."
+      "region": "EU-WEST",
+      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (31%)."
     },
     {
       "job": "batch-embed-nightly",
-      "region": "SA-EAST",
-      "rationale": "Regola semplice (modalità gratuita): São Paulo ha lo stress idrico più basso attualmente (30%)."
+      "region": "EU-WEST",
+      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (31%)."
     },
     {
       "job": "inference-api-live",
@@ -74,6 +74,6 @@
       "rationale": "Job non flessibile: eseguito nella regione di origine, non instradabile."
     }
   ],
-  "liters_avoided_total": 33116.4,
-  "liters_avoided_this_run": 67.2
+  "liters_avoided_total": 33182.4,
+  "liters_avoided_this_run": 66.0
 }
