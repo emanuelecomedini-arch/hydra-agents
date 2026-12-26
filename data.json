@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-25T22:19:11+00:00",
+  "last_updated": "2026-12-26T03:54:17+00:00",
   "regions": [
     {
       "code": "US-EAST",
       "name": "Virginia",
       "stress": 50,
       "weather": {
-        "temperature_c": 2.5,
+        "temperature_c": 0.1,
         "precipitation_today_mm": 1.6,
         "precipitation_now_mm": 0.0
       }
@@ -14,21 +14,21 @@
     {
       "code": "EU-WEST",
       "name": "Dublino",
-      "stress": 31,
+      "stress": 15,
       "weather": {
-        "temperature_c": 13.8,
-        "precipitation_today_mm": 0.1,
-        "precipitation_now_mm": 0.03
+        "temperature_c": 12.5,
+        "precipitation_today_mm": 11.9,
+        "precipitation_now_mm": 0.08
       }
     },
     {
       "code": "AP-SE",
       "name": "Singapore",
-      "stress": 30,
+      "stress": 36,
       "weather": {
-        "temperature_c": 23.6,
-        "precipitation_today_mm": 22.4,
-        "precipitation_now_mm": 0.18
+        "temperature_c": 30.0,
+        "precipitation_today_mm": 15.0,
+        "precipitation_now_mm": 0.0
       }
     },
     {
@@ -36,17 +36,17 @@
       "name": "São Paulo",
       "stress": 36,
       "weather": {
-        "temperature_c": 26.4,
-        "precipitation_today_mm": 3.9,
+        "temperature_c": 25.2,
+        "precipitation_today_mm": 0.0,
         "precipitation_now_mm": 0.0
       }
     },
     {
       "code": "US-SW",
       "name": "Phoenix",
-      "stress": 91,
+      "stress": 86,
       "weather": {
-        "temperature_c": 17.2,
+        "temperature_c": 8.2,
         "precipitation_today_mm": 0.0,
         "precipitation_now_mm": 0.0
       }
@@ -55,18 +55,18 @@
   "decisions": [
     {
       "job": "training-llm-7b",
-      "region": "AP-SE",
-      "rationale": "Regola semplice (modalità gratuita): Singapore ha lo stress idrico più basso attualmente (30%)."
+      "region": "EU-WEST",
+      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (15%)."
     },
     {
       "job": "finetune-vision-v3",
-      "region": "AP-SE",
-      "rationale": "Regola semplice (modalità gratuita): Singapore ha lo stress idrico più basso attualmente (30%)."
+      "region": "EU-WEST",
+      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (15%)."
     },
     {
       "job": "batch-embed-nightly",
-      "region": "AP-SE",
-      "rationale": "Regola semplice (modalità gratuita): Singapore ha lo stress idrico più basso attualmente (30%)."
+      "region": "EU-WEST",
+      "rationale": "Regola semplice (modalità gratuita): Dublino ha lo stress idrico più basso attualmente (15%)."
     },
     {
       "job": "inference-api-live",
@@ -74,6 +74,6 @@
       "rationale": "Job non flessibile: eseguito nella regione di origine, non instradabile."
     }
   ],
-  "liters_avoided_total": 33468.0,
-  "liters_avoided_this_run": 73.2
+  "liters_avoided_total": 33553.2,
+  "liters_avoided_this_run": 85.2
 }
